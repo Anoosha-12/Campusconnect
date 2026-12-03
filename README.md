@@ -1,5 +1,5 @@
 # CampusConnect – Student & IT Support System
-A PHP/MySQL web app where students submit and track support requests, search a knowledge base and ask a support assistant. Admins manage tickets, statuses and FAQs.
+A PHP/MySQL university help desk where students submit and track support requests, search a knowledge base and ask a support assistant. Admins manage tickets, statuses and FAQs.
 
 ## Features
 Role-based login (student/admin) · Ticket submission and replies · Status tracking (Pending → In Progress → Resolved) · Searchable FAQs · Support assistant · Admin dashboard with statistics
